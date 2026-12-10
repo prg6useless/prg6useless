@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Saral!
-Associate Software Engineer, Computer Science graduate from Kathmandu University focused on AI, Deep Learning, and NLP.
-Experience in Grails, SpringBoot, React, Node.js, FastAPI, and SQL-based data engineering.
+Associate Software Engineer, Computer Science graduate from Kathmandu University focused on Low-Resource NLP.
+Experience in Grails, SpringBoot, React, NodeJs, FastAPI, and ML/Deep Learning technologies (PyTorch, OpenCV, Scikit-Learn, Transformer Architecture, Transfer Learning and LLMs).
 Conducted research on attention-enhanced BiLSTM models and multilingual sentiment analysis.
-Currently exploring LLMs, Transformers, LSTMs, and modern NLP systems.
+Currently exploring Low-Resource NLP challenges in LLMs.
 
 
 # 💻 Tech Stack:
